@@ -168,7 +168,7 @@ scheme is also supported.
 
 Create the entries table before starting the server:
 
-`create table entries (id int not null auto_increment primary key, \`key\` varchar(255) not null, \`value\` text not null, expiration int, unique key (\`key\`));`
+``create table entries (id int not null auto_increment primary key, `key` varchar(255) not null, `value` text not null, expiration int, unique key (`key`));``
 
 You can also set an `expire` option to the number of seconds to expire keys in.
 This is off by default, but will constantly kick back expirations on each view
